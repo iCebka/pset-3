@@ -40,7 +40,6 @@ outputs/figs/       figuras de resultados
 outputs/artifacts/  contratos, checkpoints, modelos y predicciones
 mlflow/             snapshot y checksum para restaurar tracking
 docs/               decisiones, informes de etapas y corridas.csv
-tests/              pruebas disponibles
 Dockerfile          imagen del servidor MLflow
 docker-compose.yml  servicio MLflow persistente
 requirements.txt    dependencias
