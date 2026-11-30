@@ -1,0 +1,15 @@
+modelo,feature_set,folds_completos,estado
+logistica,CORE,4,completo
+logistica,CORE_G2,4,completo
+arbol,CORE,4,completo
+arbol,CORE_G2,4,completo
+random_forest,CORE,4,completo
+random_forest,CORE_G2,4,completo
+hgb,CORE,4,completo
+hgb,CORE_G2,4,completo
+xgboost,CORE,4,completo
+xgboost,CORE_G2,4,completo
+catboost,CORE,4,completo
+catboost,CORE_G2,4,completo
+mlp,CORE,4,completo
+mlp,CORE_G2,4,completo

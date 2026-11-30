@@ -1,0 +1,11 @@
+fold,feature_set,n_train,n_val,n_entrada,n_salida,indicadores,fit_mediana_train,fit_escalado_train,vocabulario_train,transform_finitas
+2018,CORE,68218,35066,49,266,11,True,True,True,True
+2018,CORE_G2,68218,35066,53,274,15,True,True,True,True
+2019,CORE,97257,38731,49,270,11,True,True,True,True
+2019,CORE_G2,97257,38731,53,278,15,True,True,True,True
+2020,CORE,129156,42688,49,271,11,True,True,True,True
+2020,CORE_G2,129156,42688,53,279,15,True,True,True,True
+2021,CORE,164697,51395,49,275,11,True,True,True,True
+2021,CORE_G2,164697,51395,53,283,15,True,True,True,True
+train_completo,CORE,279306,0,49,284,11,True,True,True,True
+train_completo,CORE_G2,279306,0,53,292,15,True,True,True,True

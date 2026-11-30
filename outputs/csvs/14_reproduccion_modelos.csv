@@ -1,0 +1,3 @@
+id,n,max_delta,auc_muestra,estado
+random_forest_CORE_023_sin_balanceo,4000,3.3306690738754696e-16,0.7605349776147236,OK
+hgb_CORE_default,4000,0.0,0.7594075595156216,OK

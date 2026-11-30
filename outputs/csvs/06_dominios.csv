@@ -1,0 +1,5 @@
+criterio,n,jugadores
+HEIGHT_IN_CM <100,13,3
+"HEIGHT_IN_CM fuera 150–215 (referencia anterior, no regla)",13,3
+"EDAD <15 o >45 (referencia anterior, no regla)",1,1
+EDAD negativa,0,0
