@@ -4,8 +4,9 @@
 
 Pipeline reproducible de clasificación binaria para apoyar la revisión de jugadores con riesgo de depreciación de su valor de mercado. El proyecto parte de la capa Gold construida en el PSet 2; la experimentación utiliza datos retrospectivos y validación temporal. El modelo no predice el precio efectivo de una transferencia ni recomienda automáticamente vender un jugador.
 
-**Reporte: ** docs/PSet3_memo_silva_santellan_almeida_torres.pdf
-**CSV Corridas: ** docs/corridas.csv
+*Reporte: * docs/PSet3_memo_silva_santellan_almeida_torres.pdf
+
+*CSV Corridas: * docs/corridas.csv
 
 ## Resultados principales
 
