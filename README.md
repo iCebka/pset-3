@@ -75,6 +75,42 @@ python -m pip install jupyterlab nbclient ipykernel
 
 La disponibilidad de las versiones exactas debe verificarse al preparar el entorno de destino. Mantener `requirements.txt` definitivo y, si está disponible, el freeze original; no cambiar el código cubierto por hashes para hacer pasar la reproducción.
 
+## Restauración de los resultados experimentales
+
+Los datasets procesados, modelos entrenados, checkpoints y el snapshot de MLflow se distribuyen mediante la [Release pset3-v1.0.0](https://github.com/iCebka/pset-3/releases/tag/pset3-v1.0.0).
+
+Con Git LFS y GitHub CLI instalados:
+
+```bash
+git clone https://github.com/iCebka/pset-3.git
+cd pset-3
+git lfs pull
+gh auth login
+```
+
+Descargar, verificar y extraer los artefactos:
+
+```bash
+bash scripts/descargar_artifacts.sh
+```
+
+Restaurar y levantar MLflow:
+
+```bash
+bash scripts/import_mlflow.sh
+docker compose up -d mlflow
+```
+
+La interfaz de MLflow estará disponible en http://localhost:5000, con las 142 corridas experimentales y los modelos registrados bajo los alias `champion` y `challenger`.
+
+Con el entorno Python configurado según las dependencias del proyecto, verificar la reproducción:
+
+```bash
+python scripts/16_model_registry.py --hilos 4 --solo-verificar
+```
+
+Este procedimiento no requiere reentrenar modelos ni regenerar datasets. La descarga completa ocupa aproximadamente 3,56 GiB, sin contar los datos Gold.
+
 ## Ruta A — Inspeccionar resultados sin entrenar
 
 Los notebooks 01–05 consumen CSV, figuras y, en 05, `outputs/artifacts/seleccion/finalistas.json` y `outputs/artifacts/final/resultado.json`. No ejecutan fits ni regeneran datasets. Se pueden abrir directamente en Jupyter; las salidas guardadas corresponden a los archivos archivados de la campaña.
@@ -200,4 +236,5 @@ Requiere claves únicas y las mismas transformaciones retrospectivas que en 05�
 - `outputs/csvs/`, `outputs/figs/`, `outputs/artifacts/`: evidencia y trazabilidad de cada etapa. No editar ni redondear los archivos originales, especialmente los sujetos a hashes.
 
 Cargar únicamente snapshots y modelos serializados de procedencia confiable. No distribuir credenciales ni artefactos que contengan datos sujetos a restricciones. El enlace de distribución de los archivos pesados y la prueba integral externa deben completarse antes de publicar la entrega.
+
 
